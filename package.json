@@ -1,0 +1,22 @@
+{
+  "name": "badminton-fighter",
+  "version": "0.1.0",
+  "description": "Smash Legends: Hong Kong Badminton Wars - a browser 2D fighting game prototype",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "keywords": ["phaser", "fighting-game", "browser-game", "html5"],
+  "license": "MIT",
+  "dependencies": {
+    "phaser": "^3.80.1"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.1.1",
+    "typescript": "^5.5.4",
+    "vite": "^8.0.16"
+  }
+}

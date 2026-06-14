@@ -1,0 +1,19 @@
+# dependencies & build output
+node_modules/
+dist/
+
+# os / editor / logs
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# raw downloaded source assets + tooling.
+# (The build scripts art-src/*.py are kept; the *processed* game assets live in
+#  public/assets/ and ARE committed so the game runs / builds.)
+art-src/lpc/
+art-src/stages/
+art-src/fx/
+art-src/ulpc/
+art-src/audio/
+art-src/*.zip
